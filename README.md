@@ -1,5 +1,11 @@
 # rssaem_robot_guide
 
+# 트랙 테스트 수정 코드
+
+ros2 launch rssaem_app_pack kj_drive.launch.py model:=s speed_scale:=0.75 
+
+
+# 운동 테스트 패키지 install 스크립트
 
 cd ~/exercise_class/scripts
 
